@@ -1,5 +1,5 @@
-Kingside 1.0.3.
+Kingside 1.0.4.
 
-- A new app icon, and the gold king now appears on the opening screen and the home screen.
+- Settings › About now links to torusapps.com: Website, Check for updates, More apps, Privacy policy and Email. Kingside still never goes online itself; Check for updates opens its page on torusapps.com.
 
 Installs over the earlier version and keeps everything.
